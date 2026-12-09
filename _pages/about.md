@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in the School of Computer Science and Technology at East China Normal University. I previously studied at Beijing Information Science and Technology University, where I was advised by [Wenfeng Song (宋文凤)](https://buaaswf.github.io/songwenfeng/).
+I am a Ph.D. student in the School of Computer Science and Technology at East China Normal University, advised by [Prof. Changbo Wang (王长波)](https://faculty.ecnu.edu.cn/_s16/wzb/main.psp). I previously studied at Beijing Information Science and Technology University, where I was advised by [Wenfeng Song (宋文凤)](https://buaaswf.github.io/songwenfeng/).
 
 My current research focuses on data-driven physics simulation for computer graphics, especially fluid and smoke simulation. My earlier work explored controllable human motion generation and motion style transfer.
 
@@ -26,7 +26,10 @@ My current research focuses on data-driven physics simulation for computer graph
 - *2026.11*: Our work on flexible motion stylization appeared in IEEE TPAMI.
 - *2026.06*: MoCoDiff appeared in the CVPR 2026 proceedings.
 - *2026.03*: IntentMotion appeared in the AAAI 2026 proceedings.
-- *2024.03*: &nbsp;🎉🎉 One paper is accepted to CVPR 2024. 
+- *2025.10*: UMSD appeared in the ACM Multimedia 2025 proceedings.
+- *2024.03*: Our paper on arbitrary motion style transfer was accepted to CVPR 2024.
+- *2023.11*: FineStyle appeared in IEEE Transactions on Visualization and Computer Graphics (TVCG).
+- *2023.10*: Our paper on fine-grained dangerous action recognition appeared at IEEE ICIP 2023.
 
 # 📝 Publications 
 
@@ -38,9 +41,6 @@ My current research focuses on data-driven physics simulation for computer graph
 
 - **AAAI 2026** · [IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes](https://doi.org/10.1609/aaai.v40i3.37188)  
   Wenfeng Song, Shi Zheng, Xinyu Zhang, **Xingliang Jin**, Aimin Hao, Fei Hou, Xia Hou, Shuai Li
-
-- **SIGGRAPH Asia 2025 Technical Communications** · [Motion AutoStyling via Seperable Modelling of Posing and Dynamic LoRAs](https://doi.org/10.1145/3757376.3771387)  
-  Wenfeng Song, **Xingliang Jin**, Shuai Li, Chenglizhao Chen, Aimin Hao, Xia Hou
 
 - **ACM Multimedia 2025** · [UMSD: High Realism Motion Style Transfer via Unified Mamba-based Diffusion](https://doi.org/10.1145/3746027.3754873)  
   Ziyun Qian, Zeyu Xiao, **Xingliang Jin**, Dingkang Yang, Mingcheng Li, Zhenyi Wu, Dongliang Kou, Peng Zhai, Lihua Zhang
