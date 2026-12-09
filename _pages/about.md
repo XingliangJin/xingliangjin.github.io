@@ -17,13 +17,33 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a graduate student at Beijing Information Science and Technology University, advised by [Wenfeng Song (宋文凤)](https://buaaswf.github.io/songwenfeng/) My research interests are mainly in digital human motion generation, with a focus on stylized motion generation.
+I am a Ph.D. student in the School of Computer Science and Technology at East China Normal University. I previously studied at Beijing Information Science and Technology University, where I was advised by [Wenfeng Song (宋文凤)](https://buaaswf.github.io/songwenfeng/).
+
+My current research focuses on data-driven physics simulation for computer graphics, especially fluid and smoke simulation. My earlier work explored controllable human motion generation and motion style transfer.
 
 
 # 🔥 News
+- *2026.11*: Our work on flexible motion stylization appeared in IEEE TPAMI.
+- *2026.06*: MoCoDiff appeared in the CVPR 2026 proceedings.
+- *2026.03*: IntentMotion appeared in the AAAI 2026 proceedings.
 - *2024.03*: &nbsp;🎉🎉 One paper is accepted to CVPR 2024. 
 
 # 📝 Publications 
+
+- **IEEE TPAMI 2026** · [Flexible Motion Stylization via Multi-Modality Latent Diffusion Model](https://doi.org/10.1109/TPAMI.2026.3722736)  
+  Wenfeng Song, **Xingliang Jin**, Shuai Li, Aimin Hao, Xia Hou
+
+- **CVPR 2026** · [MoCoDiff: A Controllable Autoregressive Diffusion Model for Expressive Motion Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MoCoDiff_A_Controllable_Autoregressive_Diffusion_Model_for_Expressive_Motion_Generation_CVPR_2026_paper.html)  
+  Wenfeng Song, Xuehan Wang, Shuai Li, Yi Chen, Yuting Guo, Zhenyu Wu, **Xingliang Jin**, Chenglizhao Chen, Fei Hou, Hongyu Wu, Aimin Hao
+
+- **AAAI 2026** · [IntentMotion: Learning Intent-Aware Human Motion from Language in 3D Scenes](https://doi.org/10.1609/aaai.v40i3.37188)  
+  Wenfeng Song, Shi Zheng, Xinyu Zhang, **Xingliang Jin**, Aimin Hao, Fei Hou, Xia Hou, Shuai Li
+
+- **SIGGRAPH Asia 2025 Technical Communications** · [Motion AutoStyling via Seperable Modelling of Posing and Dynamic LoRAs](https://doi.org/10.1145/3757376.3771387)  
+  Wenfeng Song, **Xingliang Jin**, Shuai Li, Chenglizhao Chen, Aimin Hao, Xia Hou
+
+- **ACM Multimedia 2025** · [UMSD: High Realism Motion Style Transfer via Unified Mamba-based Diffusion](https://doi.org/10.1145/3746027.3754873)  
+  Ziyun Qian, Zeyu Xiao, **Xingliang Jin**, Dingkang Yang, Mingcheng Li, Zhenyi Wu, Dongliang Kou, Peng Zhai, Lihua Zhang
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/MCM-LDM.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -65,8 +85,9 @@ Wenfeng Song, **Xingliang Jin**, Yang Ding, Yang Gao, Xia Hou
 # 🎖 Honors and Awards
 - *2023.10* The First Prize Scholarship.
 
-# 📖 Educations
-- *2022.09 - 2025.06 (now)*, Master, Beijing Beijing Information Science & Technology University, Beijing.
+# 📖 Education
+- *2025 – Present*, Ph.D. student, School of Computer Science and Technology, East China Normal University, Shanghai.
+- *2022.09 - 2025.06*, Master's studies, Beijing Information Science and Technology University, Beijing.
 - *2018.09 - 2022.06*, Undergraduate, Chongqing University of Technology, Chongqing.
 
 # 💬 Invited Talks
