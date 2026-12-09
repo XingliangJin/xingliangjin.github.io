@@ -92,3 +92,6 @@ Wenfeng Song, **Xingliang Jin**, Yang Ding, Yang Gao, Xia Hou
 
 # 💬 Invited Talks
 - *2023.10*, online presentation at ISMAR 2023.
+
+# 💼 Internships
+- *2024.11 – 2025.09*, Algorithm Intern, 心言集团（测测）. I researched algorithms for generating human motions that interact with 3D scenes.
